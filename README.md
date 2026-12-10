@@ -1,6 +1,6 @@
 # pantomias
 
-App which shows random images suitable for pantomime
+A party game app which shows random images suitable for pantomime.
 
 ## Getting Started
 
